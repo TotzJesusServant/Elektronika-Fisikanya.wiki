@@ -18,7 +18,7 @@ Dengan demikian, perbedaan utama antara \( dB \) dan \( B \) adalah bahwa \( dB 
 
 Tentu, berikut adalah contoh soal sederhana yang melibatkan pengintegrasian \( dB \) untuk mencari \( B \):
 
-##Contoh Soal:**
+## Contoh Soal:**
 Sebuah kawat lurus panjang membawa arus sebesar 2 A. Jarak dari titik A ke kawat tersebut adalah 0.1 meter. Hitunglah medan magnetik di titik A yang disebabkan oleh kawat tersebut.
 
 **Solusi:**
